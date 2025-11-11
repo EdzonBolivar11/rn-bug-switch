@@ -1,0 +1,579 @@
+  $ /Users/edzonbolivar/.nvm/versions/node/v20.19.5/bin/node -p require.resolve(     "react-native/scripts/react_native_pods.rb",     {paths: [process.argv[1]]},   ) /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios
+  /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/node_modules/react-native/scripts/react_native_pods.rb
+Found 1 module for target `AwesomeProject`
+link_native_modules! {ios_packages: [{configurations: [], name: "react-native-safe-area-context", root: "/Volumes/ExternalSSD/Companies/Metova/AwesomeProject/node_modules/react-native-safe-area-context", path: "../node_modules/react-native-safe-area-context", podspec_path: "/Volumes/ExternalSSD/Companies/Metova/AwesomeProject/node_modules/react-native-safe-area-context/react-native-safe-area-context.podspec", script_phases: []}], ios_project_root_path: "/Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios", react_native_path: "../node_modules/react-native"}
+Auto-linking React Native module for target `AwesomeProject`: react-native-safe-area-context
+Framework build type is static library
+[ReactNativeDependencies] Setting up ReactNativeDependencies...
+[ReactNativeDependencies] Building from source: true
+[ReactNativeDependencies] Source: 
+[ReactNativeCore] Setting up ReactNativeCore...
+[ReactNativeCore] Building from source: true
+[ReactNativeCore] Source: 
+Configuring the target with the New Architecture
+  $ /Users/edzonbolivar/.nvm/versions/node/v20.19.5/bin/node ./../node_modules/react-native/scripts/generate-codegen-artifacts.js -p /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/.. -o /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios -t ios
+  [36m[1m[Codegen][0m Analyzing /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/package.json[0m
+  [36m[1m[Codegen][0m [33mSearching for codegen-enabled libraries in the app.[0m
+  [36m[1m[Codegen][0m [33mThe "codegenConfig" field is not defined in package.json. Assuming there is nothing to generate at the app level.[0m
+  [36m[1m[Codegen][0m [33mSearching for codegen-enabled libraries in react-native.config.js[0m
+  [36m[1m[Codegen][0m Found react-native-safe-area-context[0m
+  [36m[1m[Codegen][0m Processing safeareacontext[0m
+  [36m[1m[Codegen][0m [33mSearching for podspec in the project dependencies.[0m
+  [36m[1m[Codegen][0m Supported Apple platforms: ios, macos, tvos, visionos for safeareacontext[0m
+  [36m[1m[Codegen][0m Generating Native Code for safeareacontext - ios[0m
+  [36m[1m[Codegen][0m Generated artifacts: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios[0m
+  [36m[1m[Codegen][0m Generating RCTThirdPartyComponentsProvider.h[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTThirdPartyComponentsProvider.h[0m
+  [36m[1m[Codegen][0m Generating RCTThirdPartyComponentsProvider.mm[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTThirdPartyComponentsProvider.mm[0m
+  [36m[1m[Codegen][0m Generating RCTModulesProvider.h[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTModuleProviders.h[0m
+  [36m[1m[Codegen][0m Generating RCTModuleProviders.mm[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTModuleProviders.mm[0m
+  [36m[1m[Codegen][0m Generating RCTAppDependencyProvider[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTAppDependencyProvider.h[0m
+  [36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTAppDependencyProvider.mm[0m
+  [36m[1m[Codegen][0m Generated podspec: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/ReactAppDependencyProvider.podspec[0m
+  [36m[1m[Codegen][0m Generated podspec: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/ReactCodegen.podspec[0m
+  [36m[1m[Codegen][0m [33mDone.[0m
+[36m[1m[Codegen][0m Analyzing /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/package.json[0m
+[36m[1m[Codegen][0m [33mSearching for codegen-enabled libraries in the app.[0m
+[36m[1m[Codegen][0m [33mThe "codegenConfig" field is not defined in package.json. Assuming there is nothing to generate at the app level.[0m
+[36m[1m[Codegen][0m [33mSearching for codegen-enabled libraries in react-native.config.js[0m
+[36m[1m[Codegen][0m Found react-native-safe-area-context[0m
+[36m[1m[Codegen][0m Processing safeareacontext[0m
+[36m[1m[Codegen][0m [33mSearching for podspec in the project dependencies.[0m
+[36m[1m[Codegen][0m Supported Apple platforms: ios, macos, tvos, visionos for safeareacontext[0m
+[36m[1m[Codegen][0m Generating Native Code for safeareacontext - ios[0m
+[36m[1m[Codegen][0m Generated artifacts: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios[0m
+[36m[1m[Codegen][0m Generating RCTThirdPartyComponentsProvider.h[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTThirdPartyComponentsProvider.h[0m
+[36m[1m[Codegen][0m Generating RCTThirdPartyComponentsProvider.mm[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTThirdPartyComponentsProvider.mm[0m
+[36m[1m[Codegen][0m Generating RCTModulesProvider.h[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTModuleProviders.h[0m
+[36m[1m[Codegen][0m Generating RCTModuleProviders.mm[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTModuleProviders.mm[0m
+[36m[1m[Codegen][0m Generating RCTAppDependencyProvider[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTAppDependencyProvider.h[0m
+[36m[1m[Codegen][0m Generated artifact: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/RCTAppDependencyProvider.mm[0m
+[36m[1m[Codegen][0m Generated podspec: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/ReactAppDependencyProvider.podspec[0m
+[36m[1m[Codegen][0m Generated podspec: /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/ios/build/generated/ios/ReactCodegen.podspec[0m
+[36m[1m[Codegen][0m [33mDone.[0m
+  Preparing
+
+Updating local specs repositories
+
+Adding spec repo `trunk` with CDN `https://cdn.cocoapods.org/`
+  CDN: trunk Relative path downloaded: CocoaPods-version.yml, save ETag: "69125e9f-38"
+  CDN: trunk Relative path: CocoaPods-version.yml exists! Returning local because checking is only performed in repo update
+
+Updating spec repo `trunk`
+  CDN: trunk Relative path downloaded: deprecated_podspecs.txt, save ETag: W/"69125cd8-d2589"
+  CDN: trunk Going to update 1 files
+  CDN: trunk Relative path: CocoaPods-version.yml, has ETag? "69125e9f-38"
+  CDN: trunk Relative path not modified: CocoaPods-version.yml
+
+Analyzing dependencies
+
+Inspecting targets to integrate
+  Using `ARCHS` setting to build architectures of target `Pods-AwesomeProject`: (``)
+
+Fetching external sources
+-> Fetching podspec for `DoubleConversion` from `../node_modules/react-native/third-party-podspecs/DoubleConversion.podspec`
+-> Fetching podspec for `FBLazyVector` from `../node_modules/react-native/Libraries/FBLazyVector`
+-> Fetching podspec for `RCT-Folly` from `../node_modules/react-native/third-party-podspecs/RCT-Folly.podspec`
+-> Fetching podspec for `RCTDeprecation` from `../node_modules/react-native/ReactApple/Libraries/RCTFoundation/RCTDeprecation`
+-> Fetching podspec for `RCTRequired` from `../node_modules/react-native/Libraries/Required`
+-> Fetching podspec for `RCTTypeSafety` from `../node_modules/react-native/Libraries/TypeSafety`
+-> Fetching podspec for `React` from `../node_modules/react-native/`
+-> Fetching podspec for `React-Core` from `../node_modules/react-native/`
+-> Fetching podspec for `React-CoreModules` from `../node_modules/react-native/React/CoreModules`
+-> Fetching podspec for `React-Fabric` from `../node_modules/react-native/ReactCommon`
+-> Fetching podspec for `React-FabricComponents` from `../node_modules/react-native/ReactCommon`
+-> Fetching podspec for `React-FabricImage` from `../node_modules/react-native/ReactCommon`
+-> Fetching podspec for `React-ImageManager` from `../node_modules/react-native/ReactCommon/react/renderer/imagemanager/platform/ios`
+-> Fetching podspec for `React-Mapbuffer` from `../node_modules/react-native/ReactCommon`
+-> Fetching podspec for `React-NativeModulesApple` from `../node_modules/react-native/ReactCommon/react/nativemodule/core/platform/ios`
+-> Fetching podspec for `React-RCTActionSheet` from `../node_modules/react-native/Libraries/ActionSheetIOS`
+-> Fetching podspec for `React-RCTAnimation` from `../node_modules/react-native/Libraries/NativeAnimation`
+-> Fetching podspec for `React-RCTAppDelegate` from `../node_modules/react-native/Libraries/AppDelegate`
+-> Fetching podspec for `React-RCTBlob` from `../node_modules/react-native/Libraries/Blob`
+-> Fetching podspec for `React-RCTFBReactNativeSpec` from `../node_modules/react-native/React`
+-> Fetching podspec for `React-RCTFabric` from `../node_modules/react-native/React`
+-> Fetching podspec for `React-RCTImage` from `../node_modules/react-native/Libraries/Image`
+-> Fetching podspec for `React-RCTLinking` from `../node_modules/react-native/Libraries/LinkingIOS`
+-> Fetching podspec for `React-RCTNetwork` from `../node_modules/react-native/Libraries/Network`
+-> Fetching podspec for `React-RCTRuntime` from `../node_modules/react-native/React/Runtime`
+-> Fetching podspec for `React-RCTSettings` from `../node_modules/react-native/Libraries/Settings`
+-> Fetching podspec for `React-RCTText` from `../node_modules/react-native/Libraries/Text`
+-> Fetching podspec for `React-RCTVibration` from `../node_modules/react-native/Libraries/Vibration`
+-> Fetching podspec for `React-RuntimeApple` from `../node_modules/react-native/ReactCommon/react/runtime/platform/ios`
+-> Fetching podspec for `React-RuntimeCore` from `../node_modules/react-native/ReactCommon/react/runtime`
+-> Fetching podspec for `React-RuntimeHermes` from `../node_modules/react-native/ReactCommon/react/runtime`
+-> Fetching podspec for `React-callinvoker` from `../node_modules/react-native/ReactCommon/callinvoker`
+-> Fetching podspec for `React-cxxreact` from `../node_modules/react-native/ReactCommon/cxxreact`
+-> Fetching podspec for `React-debug` from `../node_modules/react-native/ReactCommon/react/debug`
+-> Fetching podspec for `React-defaultsnativemodule` from `../node_modules/react-native/ReactCommon/react/nativemodule/defaults`
+-> Fetching podspec for `React-domnativemodule` from `../node_modules/react-native/ReactCommon/react/nativemodule/dom`
+-> Fetching podspec for `React-featureflags` from `../node_modules/react-native/ReactCommon/react/featureflags`
+-> Fetching podspec for `React-featureflagsnativemodule` from `../node_modules/react-native/ReactCommon/react/nativemodule/featureflags`
+-> Fetching podspec for `React-graphics` from `../node_modules/react-native/ReactCommon/react/renderer/graphics`
+-> Fetching podspec for `React-hermes` from `../node_modules/react-native/ReactCommon/hermes`
+-> Fetching podspec for `React-idlecallbacksnativemodule` from `../node_modules/react-native/ReactCommon/react/nativemodule/idlecallbacks`
+-> Fetching podspec for `React-jserrorhandler` from `../node_modules/react-native/ReactCommon/jserrorhandler`
+-> Fetching podspec for `React-jsi` from `../node_modules/react-native/ReactCommon/jsi`
+-> Fetching podspec for `React-jsiexecutor` from `../node_modules/react-native/ReactCommon/jsiexecutor`
+-> Fetching podspec for `React-jsinspector` from `../node_modules/react-native/ReactCommon/jsinspector-modern`
+-> Fetching podspec for `React-jsinspectorcdp` from `../node_modules/react-native/ReactCommon/jsinspector-modern/cdp`
+-> Fetching podspec for `React-jsinspectornetwork` from `../node_modules/react-native/ReactCommon/jsinspector-modern/network`
+-> Fetching podspec for `React-jsinspectortracing` from `../node_modules/react-native/ReactCommon/jsinspector-modern/tracing`
+-> Fetching podspec for `React-jsitooling` from `../node_modules/react-native/ReactCommon/jsitooling`
+-> Fetching podspec for `React-jsitracing` from `../node_modules/react-native/ReactCommon/hermes/executor/`
+-> Fetching podspec for `React-logger` from `../node_modules/react-native/ReactCommon/logger`
+-> Fetching podspec for `React-microtasksnativemodule` from `../node_modules/react-native/ReactCommon/react/nativemodule/microtasks`
+-> Fetching podspec for `React-oscompat` from `../node_modules/react-native/ReactCommon/oscompat`
+-> Fetching podspec for `React-perflogger` from `../node_modules/react-native/ReactCommon/reactperflogger`
+-> Fetching podspec for `React-performancetimeline` from `../node_modules/react-native/ReactCommon/react/performance/timeline`
+-> Fetching podspec for `React-rendererconsistency` from `../node_modules/react-native/ReactCommon/react/renderer/consistency`
+-> Fetching podspec for `React-renderercss` from `../node_modules/react-native/ReactCommon/react/renderer/css`
+-> Fetching podspec for `React-rendererdebug` from `../node_modules/react-native/ReactCommon/react/renderer/debug`
+-> Fetching podspec for `React-runtimeexecutor` from `../node_modules/react-native/ReactCommon/runtimeexecutor`
+-> Fetching podspec for `React-runtimescheduler` from `../node_modules/react-native/ReactCommon/react/renderer/runtimescheduler`
+-> Fetching podspec for `React-timing` from `../node_modules/react-native/ReactCommon/react/timing`
+-> Fetching podspec for `React-utils` from `../node_modules/react-native/ReactCommon/react/utils`
+-> Fetching podspec for `ReactAppDependencyProvider` from `build/generated/ios`
+-> Fetching podspec for `ReactCodegen` from `build/generated/ios`
+-> Fetching podspec for `ReactCommon` from `../node_modules/react-native/ReactCommon`
+-> Fetching podspec for `Yoga` from `../node_modules/react-native/ReactCommon/yoga`
+-> Fetching podspec for `boost` from `../node_modules/react-native/third-party-podspecs/boost.podspec`
+-> Fetching podspec for `fast_float` from `../node_modules/react-native/third-party-podspecs/fast_float.podspec`
+-> Fetching podspec for `fmt` from `../node_modules/react-native/third-party-podspecs/fmt.podspec`
+-> Fetching podspec for `glog` from `../node_modules/react-native/third-party-podspecs/glog.podspec`
+-> Fetching podspec for `hermes-engine` from `../node_modules/react-native/sdks/hermes-engine/hermes-engine.podspec`
+  $ /Users/edzonbolivar/.nvm/versions/node/v20.19.5/bin/node -p require.resolve(     "react-native",     {paths: [process.argv[1]]},     ) /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/node_modules/react-native/sdks/hermes-engine
+  /Volumes/ExternalSSD/Companies/Metova/AwesomeProject/node_modules/react-native/index.js
+[Hermes] Using release tarball from URL: https://repo1.maven.org/maven2/com/facebook/react/react-native-artifacts/0.81.4/react-native-artifacts-0.81.4-hermes-ios-debug.tar.gz
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0 29.0M    0  125k    0     0   430k      0  0:01:09 --:--:--  0:01:09  429k 32 29.0M   32 9551k    0     0  7208k      0  0:00:04  0:00:01  0:00:03 7203k100 29.0M  100 29.0M    0     0  14.2M      0  0:00:02  0:00:02 --:--:-- 14.2M
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0 20.3M    0  126k    0     0   504k      0  0:00:41 --:--:--  0:00:41  504k100 20.3M  100 20.3M    0     0  18.3M      0  0:00:01  0:00:01 --:--:-- 18.3M
+-> Fetching podspec for `react-native-safe-area-context` from `../node_modules/react-native-safe-area-context`
+
+Resolving dependencies of `Podfile`
+  CDN: trunk URL couldn't be downloaded: https://cdn.cocoapods.org/all_pods_versions_a_9_3.txt Response: Error in the HTTP2 framing layer, retries: 4
+  CDN: trunk Relative path downloaded: all_pods_versions_a_9_3.txt, save ETag: W/"69125e9f-850"
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.1/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.1/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.2.0/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.2.0/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.3.1-beta2/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.3.1-beta2/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.4/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.4/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.4.1/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.4.1/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.4.2/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.4.2/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.5.0/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.5.0/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.5.1/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.5.1/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.6.0/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.6.0/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.6.1/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.6.1/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.7.0/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.7.0/SocketRocket.podspec.json
+  CDN: trunk Redirecting from https://cdn.cocoapods.org/Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json to https://cdn.jsdelivr.net/cocoa/Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.2.0/SocketRocket.podspec.json, save ETag: W/"24d-VKSsLzVMToxR713NShO8VW1PK3w"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json, save ETag: W/"3b4-1Kq+ZJvh42jRMY/fKKAi1xTWV0g"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.6.0/SocketRocket.podspec.json, save ETag: W/"39a-/M7z+cXO3qE1Op72rakE/eENZgg"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.3.1-beta2/SocketRocket.podspec.json, save ETag: W/"259-coSrk3CgbJmrqSsv46Mq7dD5pvo"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.4/SocketRocket.podspec.json, save ETag: W/"280-AUQ5M7e8NiYhMl9GB7gLQoaplwc"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.4.1/SocketRocket.podspec.json, save ETag: W/"284-7gtcNBgtN7tPH41ii75zdxgSbao"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.4.2/SocketRocket.podspec.json, save ETag: W/"284-/+CBGbAO+YL2w3BSpHBaBXyElK0"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.7.0/SocketRocket.podspec.json, save ETag: W/"39d-q6xvXeTU1i0k4Rho16L0J+DvlA0"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.5.1/SocketRocket.podspec.json, save ETag: W/"2e6-1XxxWbg8PGZVdFzRUwKqJLa65TE"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.6.1/SocketRocket.podspec.json, save ETag: W/"39d-8yzVTvvg8JXE11lIgeUmGc/oCxc"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.1/SocketRocket.podspec.json, save ETag: W/"270-aVNgR/uu5/X3ooSnfCumB8crKjA"
+  CDN: trunk Relative path downloaded: Specs/a/9/3/SocketRocket/0.5.0/SocketRocket.podspec.json, save ETag: W/"2e6-LFHvzNLXPJmpI0B8pLBufp2pXb8"
+  CDN: trunk Relative path: Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json modified during this run! Returning local
+  CDN: trunk Relative path: Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json modified during this run! Returning local
+  CDN: trunk Relative path: Specs/a/9/3/SocketRocket/0.7.1/SocketRocket.podspec.json modified during this run! Returning local
+
+Comparing resolved specification to the sandbox manifest
+  A DoubleConversion
+  A FBLazyVector
+  A RCT-Folly
+  A RCTDeprecation
+  A RCTRequired
+  A RCTTypeSafety
+  A React
+  A React-Core
+  A React-CoreModules
+  A React-Fabric
+  A React-FabricComponents
+  A React-FabricImage
+  A React-ImageManager
+  A React-Mapbuffer
+  A React-NativeModulesApple
+  A React-RCTActionSheet
+  A React-RCTAnimation
+  A React-RCTAppDelegate
+  A React-RCTBlob
+  A React-RCTFBReactNativeSpec
+  A React-RCTFabric
+  A React-RCTImage
+  A React-RCTLinking
+  A React-RCTNetwork
+  A React-RCTRuntime
+  A React-RCTSettings
+  A React-RCTText
+  A React-RCTVibration
+  A React-RuntimeApple
+  A React-RuntimeCore
+  A React-RuntimeHermes
+  A React-callinvoker
+  A React-cxxreact
+  A React-debug
+  A React-defaultsnativemodule
+  A React-domnativemodule
+  A React-featureflags
+  A React-featureflagsnativemodule
+  A React-graphics
+  A React-hermes
+  A React-idlecallbacksnativemodule
+  A React-jserrorhandler
+  A React-jsi
+  A React-jsiexecutor
+  A React-jsinspector
+  A React-jsinspectorcdp
+  A React-jsinspectornetwork
+  A React-jsinspectortracing
+  A React-jsitooling
+  A React-jsitracing
+  A React-logger
+  A React-microtasksnativemodule
+  A React-oscompat
+  A React-perflogger
+  A React-performancetimeline
+  A React-rendererconsistency
+  A React-renderercss
+  A React-rendererdebug
+  A React-runtimeexecutor
+  A React-runtimescheduler
+  A React-timing
+  A React-utils
+  A ReactAppDependencyProvider
+  A ReactCodegen
+  A ReactCommon
+  A SocketRocket
+  A Yoga
+  A boost
+  A fast_float
+  A fmt
+  A glog
+  A hermes-engine
+  A react-native-safe-area-context
+
+Downloading dependencies
+
+-> Installing DoubleConversion (1.1.6)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/google/double-conversion.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-b965g5 --template= --single-branch --depth 1 --branch v1.1.6
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-b965g5'...
+     Note: switching to '361924fb61c043627d4179e941a102d543f6efa0'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-b965g5/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/DoubleConversion/77f51e588bfe0e5c4fa6e9c580da62c6-cb417
+ > Running prepare command
+   $ /bin/bash -c  set -e mv src double-conversion
+  > Copying DoubleConversion from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/DoubleConversion/77f51e588bfe0e5c4fa6e9c580da62c6-cb417` to `Pods/DoubleConversion`
+
+-> Installing FBLazyVector (0.81.4)
+
+-> Installing RCT-Folly (2024.11.18.00)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/facebook/folly.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-w4zayb --template= --single-branch --depth 1 --branch v2024.11.18.00
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-w4zayb'...
+     Note: switching to '0660ead5b610047a279cc291129e98e3f2a1fc37'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-w4zayb/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/RCT-Folly/5456eaeed7ed94cba6507f2b03c47dc1-846fd
+ > Running prepare command
+   $ /bin/bash -c  set -e echo '#pragma once  #define FOLLY_MOBILE 1 #define FOLLY_USE_LIBCPP 1 #define FOLLY_HAVE_PTHREAD 1 #define FOLLY_CFG_NO_COROUTINES 1 #define FOLLY_HAVE_CLOCK_GETTIME 1  #pragma clang diagnostic ignored "-Wcomma"' > folly/folly-config.h
+  > Copying RCT-Folly from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/RCT-Folly/5456eaeed7ed94cba6507f2b03c47dc1-846fd` to `Pods/RCT-Folly`
+
+-> Installing RCTDeprecation (0.81.4)
+
+-> Installing RCTRequired (0.81.4)
+
+-> Installing RCTTypeSafety (0.81.4)
+
+-> Installing React (0.81.4)
+
+-> Installing React-Core (0.81.4)
+
+-> Installing React-CoreModules (0.81.4)
+
+-> Installing React-Fabric (0.81.4)
+
+-> Installing React-FabricComponents (0.81.4)
+
+-> Installing React-FabricImage (0.81.4)
+
+-> Installing React-ImageManager (0.81.4)
+
+-> Installing React-Mapbuffer (0.81.4)
+
+-> Installing React-NativeModulesApple (0.81.4)
+
+-> Installing React-RCTActionSheet (0.81.4)
+
+-> Installing React-RCTAnimation (0.81.4)
+
+-> Installing React-RCTAppDelegate (0.81.4)
+
+-> Installing React-RCTBlob (0.81.4)
+
+-> Installing React-RCTFBReactNativeSpec (0.81.4)
+
+-> Installing React-RCTFabric (0.81.4)
+
+-> Installing React-RCTImage (0.81.4)
+
+-> Installing React-RCTLinking (0.81.4)
+
+-> Installing React-RCTNetwork (0.81.4)
+
+-> Installing React-RCTRuntime (0.81.4)
+
+-> Installing React-RCTSettings (0.81.4)
+
+-> Installing React-RCTText (0.81.4)
+
+-> Installing React-RCTVibration (0.81.4)
+
+-> Installing React-RuntimeApple (0.81.4)
+
+-> Installing React-RuntimeCore (0.81.4)
+
+-> Installing React-RuntimeHermes (0.81.4)
+
+-> Installing React-callinvoker (0.81.4)
+
+-> Installing React-cxxreact (0.81.4)
+
+-> Installing React-debug (0.81.4)
+
+-> Installing React-defaultsnativemodule (0.81.4)
+
+-> Installing React-domnativemodule (0.81.4)
+
+-> Installing React-featureflags (0.81.4)
+
+-> Installing React-featureflagsnativemodule (0.81.4)
+
+-> Installing React-graphics (0.81.4)
+
+-> Installing React-hermes (0.81.4)
+
+-> Installing React-idlecallbacksnativemodule (0.81.4)
+
+-> Installing React-jserrorhandler (0.81.4)
+
+-> Installing React-jsi (0.81.4)
+
+-> Installing React-jsiexecutor (0.81.4)
+
+-> Installing React-jsinspector (0.81.4)
+
+-> Installing React-jsinspectorcdp (0.81.4)
+
+-> Installing React-jsinspectornetwork (0.81.4)
+
+-> Installing React-jsinspectortracing (0.81.4)
+
+-> Installing React-jsitooling (0.81.4)
+
+-> Installing React-jsitracing (0.81.4)
+
+-> Installing React-logger (0.81.4)
+
+-> Installing React-microtasksnativemodule (0.81.4)
+
+-> Installing React-oscompat (0.81.4)
+
+-> Installing React-perflogger (0.81.4)
+
+-> Installing React-performancetimeline (0.81.4)
+
+-> Installing React-rendererconsistency (0.81.4)
+
+-> Installing React-renderercss (0.81.4)
+
+-> Installing React-rendererdebug (0.81.4)
+
+-> Installing React-runtimeexecutor (0.81.4)
+
+-> Installing React-runtimescheduler (0.81.4)
+
+-> Installing React-timing (0.81.4)
+
+-> Installing React-utils (0.81.4)
+
+-> Installing ReactAppDependencyProvider (0.81.4)
+
+-> Installing ReactCodegen (0.81.4)
+
+-> Installing ReactCommon (0.81.4)
+
+-> Installing SocketRocket (0.7.1)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/facebook/SocketRocket.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-m7mw4t --template= --single-branch --depth 1 --branch 0.7.1
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-m7mw4t'...
+     Note: switching to '21ac000390781823dd4bd87fdc419976e05dd7a6'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-m7mw4t/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/Release/SocketRocket/0.7.1-d4aab
+  > Copying SocketRocket from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/Release/SocketRocket/0.7.1-d4aab` to `Pods/SocketRocket`
+
+-> Installing Yoga (0.0.0)
+
+-> Installing boost (1.84.0)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/react-native-community/boost-for-react-native /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-vhwxww --template= --single-branch --depth 1 --branch v1.84.0
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-vhwxww'...
+     Note: switching to '59ed9e589e222fb6d54b3e0a81d510190801b1d9'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-vhwxww/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/boost/5abf4351d19e14b47513e0fede2147e2-7e761
+  > Copying boost from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/boost/5abf4351d19e14b47513e0fede2147e2-7e761` to `Pods/boost`
+
+-> Installing fast_float (8.0.0)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/fastfloat/fast_float.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-2zxlzj --template= --single-branch --depth 1 --branch v8.0.0
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-2zxlzj'...
+     Note: switching to '77cc847c842c49e7e3477c1e95da2b6540166d66'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-2zxlzj/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/fast_float/112fa79a55c193cdced1e49cf75b3454-b32c7
+  > Copying fast_float from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/fast_float/112fa79a55c193cdced1e49cf75b3454-b32c7` to `Pods/fast_float`
+
+-> Installing fmt (11.0.2)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/fmtlib/fmt.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-wsy6it --template= --single-branch --depth 1 --branch 11.0.2
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-wsy6it'...
+     Note: switching to '0c9fce2ffefecfdce794e1859584e25877b7b592'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-wsy6it/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/fmt/4ba9726609ff00555176ecfb2faed015-a40bb
+  > Copying fmt from `/Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/fmt/4ba9726609ff00555176ecfb2faed015-a40bb` to `Pods/fmt`
+
+-> Installing glog (0.3.5)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/google/glog.git /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-nchiq0 --template= --single-branch --depth 1 --branch v0.3.5
+     Cloning into '/var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-nchiq0'...
+     Note: switching to 'a6a166db069520dbbd653c97c2e5b12e08a8bb26'.
+     
+     You are in 'detached HEAD' state. You can look around, make experimental
+     changes and commit them, and you can discard any commits you make in this
+     state without impacting any branches by switching back to a branch.
+     
+     If you want to create a new branch to retain commits you create, you may
+     do so (now or later) by using -c with the switch command. Example:
+     
+       git switch -c <new-branch-name>
+     
+     Or undo this operation with:
+     
+       git switch -
+     
+     Turn off this advice by setting config variable advice.detachedHead to false
+     
+  $ /usr/bin/rsync -a --exclude=.git --delete /var/folders/rr/m2m1mpk15v11kydsrf94fr3w0000gn/T/tmp.VOA9r7hZ3N/d20251110-54201-nchiq0/ /Users/edzonbolivar/Library/Caches/CocoaPods/Pods/External/glog/2263bd123499e5b93b5efe24871be317-56839
+ > Running prepare command
+   $ /bin/bash -c  set -e #!/bin/bash # Copyright (c) Meta Platforms, Inc. and affiliates. # # This source code is licensed under the MIT license found in the # LICENSE file in the root directory of this source tree.  set -e  PLATFORM_NAME="${PLATFORM_NAME:-iphoneos}" CURRENT_ARCH="${CURRENT_ARCH}"  if [ -z "$CURRENT_ARCH" ] || [ "$CURRENT_ARCH" == "undefined_arch" ]; then     # Xcode 10 beta sets CURRENT_ARCH to "undefined_arch", this leads to incorrect linker arg.     # it's better to rely on platform name as fallback because architecture differs between simulator and device      if [[ "$PLATFORM_NAME" == *"simulator"* ]]; then         CURRENT_ARCH="x86_64"     else         CURRENT_ARCH="arm64"     fi fi  # @lint-ignore-every TXT2 Tab Literal if [ "$CURRENT_ARCH" == "arm64" ]; then     cat <<\EOF >>fix_glog_0.3.5_apple_silicon.patch diff --git a/config.sub b/config.sub index 1761d8b..43fa2e8 100755 --- a/config.sub +++ b/config.sub @@ -1096,6 +1096,9 @@ case $basic_machine in  		basic_machine=z8k-unknown  		os=-sim  		;; +	arm64-*) +		basic_machine=$(echo $basic_machine | sed 's/arm64/aarch64/') +		;;  	none)  		basic_machine=none-none  		os=-none EOF      patch -p1 config.sub fix_glog_0.3.5_apple_silicon.patch fi  XCRUN="$(which xcrun || true)" if [ -n "$XCRUN" ]; then   export CC="$(xcrun -find -sdk $PLATFORM_NAME cc) -arch $CURRENT_ARCH -isysroot $(xcrun -sdk $PLATFORM_NAME --show-sdk-path)"   export CXX="$CC" else   export CC="$CC:-$(which gcc)"   export CXX="$CXX:-$(which g++ || true)" fi export CXX="$CXX:-$CC"  # Remove automake symlink if it exists if [ -h "test-driver" ]; then     rm test-driver fi  # Manually disable gflags include to fix issue https://github.com/facebook/react-native/issues/28446 sed -i.bak -e 's/\@ac_cv_have_libgflags\@/0/' src/glog/logging.h.in && rm src/glog/logging.h.in.bak sed -i.bak -e 's/HAVE_LIB_GFLAGS/HAVE_LIB_GFLAGS_DISABLED/' src/config.h.in && rm src/config.h.in.bak  ./configure --host arm-apple-darwin || true  cat << EOF >> src/config.h /* Add in so we have Apple Target Conditionals */ #ifdef __APPLE__ #include <TargetConditionals.h> #include <Availability.h> #endif  /* Special configuration for AppleTVOS */ #if TARGET_OS_TV #undef HAVE_SYSCALL_H #undef HAVE_SYS_SYSCALL_H #undef OS_MACOSX /* NO_THREADS needed right now for Xcode 16 */ #define NO_THREADS #endif  /* Special configuration for ucontext */ #undef HAVE_UCONTEXT_H #undef PC_FROM_UCONTEXT #if defined(__x86_64__) #define PC_FROM_UCONTEXT uc_mcontext->__ss.__rip #elif defined(__i386__) #define PC_FROM_UCONTEXT uc_mcontext->__ss.__eip #endif EOF  # Prepare exported header include EXPORTED_INCLUDE_DIR="exported/glog" mkdir -p exported/glog cp -f src/glog/log_severity.h "$EXPORTED_INCLUDE_DIR/" cp -f src/glog/logging.h "$EXPORTED_INCLUDE_DIR/" cp -f src/glog/raw_logging.h "$EXPORTED_INCLUDE_DIR/" cp -f src/glog/stl_logging.h "$EXPORTED_INCLUDE_DIR/" cp -f src/glog/vlog_is_on.h "$EXPORTED_INCLUDE_DIR/"
